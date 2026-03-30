@@ -1,0 +1,83 @@
+<html>
+
+<head>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>Admin Panel</h1>
+
+<div class="container">
+
+<div class="card">
+
+Tariff : <span id="tariff"></span>
+
+</div>
+
+<div class="card">
+
+Balance : <span id="balance"></span>
+
+</div>
+
+<div class="card">
+
+Energy : <span id="energy"></span>
+
+</div>
+
+
+<div class="card">
+
+<form action="/update_tariff" method="POST">
+
+<input name="tariff" placeholder="new tariff">
+
+<button>Update Tariff</button>
+
+</form>
+
+</div>
+
+
+<div class="card">
+
+<form action="/recharge" method="POST">
+
+<input name="amount" placeholder="Recharge">
+
+<button>Recharge</button>
+
+</form>
+
+</div>
+
+
+<div class="card">
+
+<a href="/relay_on"><button>Relay ON</button></a>
+
+<a href="/relay_off"><button>Relay OFF</button></a>
+
+</div>
+
+
+<canvas id="energyChart"></canvas>
+
+
+<a href="/logout">Logout</a>
+
+</div>
+
+<script src="/static/js/dashboard.js"></script>
+<script src="/static/js/chart.js"></script>
+
+</body>
+
+</html>
